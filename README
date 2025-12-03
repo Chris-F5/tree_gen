@@ -1,0 +1,11 @@
+I wrote this while I was in 6th form.
+
+There is a 'NEA Project' you need to do for A-Level computer science in the UK.
+I ended up writing a typesetting system for my NEA, but before coming up with
+that idea I was writing this procedural pixel art tree generator here.
+I was not using git for version control because I needed to access the files
+from school computers. So I lost a lot of the source code which is a shame.
+But I managed to find some stuff which I am archiving here.
+
+The reason I switched from tree-gen to typesetting was because I had a growing
+feeling that generating trees is a useless task.

@@ -1,0 +1,16 @@
+DEBUG = 1
+image_width = 128
+image_height = 128
+attractor_count = 20
+attractor_radius = 40.0
+attractor_center_x = 64
+attractor_center_y = 64
+tree_base_x = 64
+tree_base_y = 5
+space_colonization_node_spacing = 1.0
+space_colonization_node_kill_distance = 3.0
+" This can be any positive value. The lower, the more 'momentum'
+" branches grow with.
+space_colonization_attractor_pull_coefficient = 0.05
+" best if this is 
+space_colonization_attractor_pull_exponent = 0.0

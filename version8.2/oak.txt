@@ -1,0 +1,13 @@
+DEBUG = 1
+image_width = 128
+image_height = 128
+attractor_count = 30
+attractor_radius = 30.0
+attractor_center_x = 64
+attractor_center_y = 60
+tree_base_x = 64
+tree_base_y = 5
+space_colonization_node_spacing = 1.0
+space_colonization_node_kill_distance = 4.0
+space_colonization_attractor_pull_coefficient = 1.0
+space_colonization_attractor_pull_exponent = 1.5
